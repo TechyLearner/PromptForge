@@ -1,0 +1,12 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-8.3.4, pluggy-1.6.0
+rootdir: C:\Users\Avinash\Desktop\ME\Project Development\Projects\Better Assessment\backend
+plugins: anyio-4.10.0, cov-6.0.0
+collected 59 items
+
+tests\test_api.py .....................                                  [ 35%]
+tests\test_models.py ..........                                          [ 52%]
+tests\test_services.py .............                                     [ 74%]
+tests\test_template_engine.py ...............                            [100%]
+
+============================= 59 passed in 0.69s ==============================
